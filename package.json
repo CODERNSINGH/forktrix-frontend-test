@@ -1,0 +1,15 @@
+{
+  "name": "forktrix-frontend-test",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A frontend-only test site for Forktrix Cloud Deployments (Static Site).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}
